@@ -1,169 +1,113 @@
 # Predictive Modeling
 
-## Program Structure {#program-structure .unnumbered}
-
-::: {.callout-note}
-## Section Format
-
-This section corresponds to 1 SCORM module.
+::: {.leadcase}
+Could we predict next year's claim counts well enough to improve on a single rate for every vehicle? Start with a benchmark that the model must beat.
 :::
 
-## What Is Predictive Modeling?
+## Define the prediction
 
-::: {.callout-note}
-## Predictive Modeling
+A **target** is the outcome to predict. A **feature** is information available when the prediction is made. For an annual quote, vehicle type and past claims may be available. A repair bill received after the policy starts would introduce data leakage.
 
-Predictive modeling is the use of data and statistical methods to estimate future outcomes or expected values.
+| Question | Target | Observation unit |
+|:---|:---|:---|
+| How often will claims occur? | Claim count | Policy period |
+| How costly will a claim be? | Claim amount | Claim |
+| Will the customer stay? | Renewal indicator | Renewal offer |
+
+## Build a benchmark
+
+Applying the portfolio frequency of 0.06 to every vehicle-year gives the following fitted counts.
+
+| Segment | Exposure | Predicted | Observed | Observed / predicted |
+|:---|---:|---:|---:|---:|
+| Urban | 4,000 | 240 | 320 | 1.33 |
+| Rural | 6,000 | 360 | 280 | 0.78 |
+| Total | 10,000 | 600 | 600 | 1.00 |
+
+The total matches by construction. The shortfall of 80 urban claims cancels the excess of 80 rural claims. This is a diagnostic on the training data. It cannot establish whether a territory effect will persist.
+
+## Introduce a generalized linear model
+
+A generalized linear model connects the conditional mean to predictors through a link function. For a Poisson claim count model with positive exposure $e_i$ and an urban indicator $x_i$,
+
+$$
+\log \mathbb{E}[N_i\mid x_i,e_i]=\log e_i+\beta_0+\beta_1 x_i.
+$$
+
+The exposure term is an **offset** with coefficient fixed at one. Holding the other variables constant, twice the exposure gives twice the expected count. The ratio of urban to rural fitted frequencies is $\exp(\beta_1)$. With only these two groups it is approximately $0.08/(280/6000)=1.71$.
+
+## Connect frequency and severity
+
+Urban claims average $1{,}080{,}000/320=3{,}375$ dollars. Rural claims average about 2,571 dollars. Multiplying each segment's frequency by its average severity gives 270 and 120 dollars per vehicle-year respectively. Their exposure-weighted average returns the original 180 dollars.
+
+## Test on a later period
+
+Fit the model on earlier years and freeze its assumptions. On a later year, compare predictions with observed counts overall and by segment. Compare both models on the same policies. Check whether a few unusual losses drive the apparent improvement and explain any remaining uncertainty before recommending a change.
+
+## Practice
+
+::: {.practice data-key="ABD" data-unit=""}
+
+Select the three outcomes that could serve as targets for the questions above.
+
+1. Number of claims
+2. Amount paid per claim
+3. Policy identifier
+4. Whether a policy renews
+
+<details>
+<summary>Show solution</summary>
+
+**A, B, D** — Counts, amounts and renewal decisions measure outcomes. A policy identifier links records.
+
+</details>
+
 :::
 
-In P&C actuarial work, predictive modeling is often used to estimate claim frequency, claim severity, pure premium, retention, fraud risk, or claim outcomes.
+::: {.practice data-key="B" data-unit=""}
 
-## Why Predictive Modeling Is Useful
+Why might an actuary model frequency and severity separately?
 
-Predictive modeling helps actuaries:
+1. Separation guarantees independent losses.
+2. A feature can affect claim counts and claim size differently.
+3. It eliminates the need for exposure data.
 
--   Understand risk drivers
+<details>
+<summary>Show solution</summary>
 
--   Improve pricing segmentation
+**B** — For example, higher repair prices can increase severity even if the accident rate stays constant.
 
--   Estimate expected losses
+</details>
 
--   Detect unusual patterns
-
--   Support underwriting decisions
-
--   Monitor portfolio profitability
-
-## Common Modeling Targets
-
-In insurance, the target variable is the outcome we want to predict.
-
-Examples include:
-
--   Claim count
-
--   Claim occurrence
-
--   Claim severity
-
--   Pure premium
-
--   Loss ratio
-
--   Policy renewal
-
--   Fraud indicator
-
-## Features and Rating Variables
-
-::: {.callout-note}
-## Feature
-
-A feature is an input variable used by a predictive model.
 :::
 
-In insurance pricing, features may include:
+::: {.practice data-key="C" data-unit=""}
 
--   Age of driver
+The portfolio total matches exactly. Why should an actuary still explain segment predictions?
 
--   Territory
+1. A perfect total proves all groups are accurate.
+2. Interpretation guarantees future performance.
+3. Errors in opposite directions can cancel.
 
--   Vehicle type
+<details>
+<summary>Show solution</summary>
 
--   Prior claims
+**C** — Here one segment is understated by 80 claims and the other overstated by 80. Reviewing both reveals a pattern hidden by the total.
 
--   Coverage limit
+</details>
 
--   Deductible
-
--   Building age
-
--   Credit-based insurance score, where permitted
-
-## Modeling Frequency and Severity
-
-A common actuarial approach is to model frequency and severity separately.
-
-::: {.callout-note}
-## Expected Loss Cost
-
-$$\text{Expected Loss Cost}
-=
-\text{Expected Frequency}
-\times
-\text{Expected Severity}$$
 :::
 
-::: {.callout-tip}
-## Why Separate Frequency and Severity?
+::: {.practice data-key="320" data-unit="claims"}
 
-The factors that affect whether a claim occurs may be different from the factors that affect how expensive the claim is. Modeling them separately can produce better actuarial insight.
+In a later year the urban segment has 4,000 vehicle-years. Assuming the fitted urban frequency stays at 0.08, how many claims does the model predict?
+
+<details>
+<summary>Show solution</summary>
+
+**320 claims** — Multiply 4,000 by 0.08. Compare the prediction with the later observed count to assess calibration.
+
+</details>
+
 :::
 
-## Generalized Linear Models
-
-::: {.callout-note}
-## Generalized Linear Model
-
-A generalized linear model, or GLM, is a statistical model that relates an expected outcome to explanatory variables through a link function.
-:::
-
-GLMs are widely used in insurance pricing because they provide a balance between interpretability, flexibility, and statistical structure.
-
-## Model Evaluation
-
-A predictive model should be evaluated using both statistical and business criteria.
-
-Important questions include:
-
--   Does the model predict well?
-
--   Are the results stable?
-
--   Are the variables reasonable?
-
--   Can the model be explained?
-
--   Does the model align with business and regulatory constraints?
-
--   Does the model improve decision-making?
-
-## Actuarial Judgment
-
-::: {.callout-note}
-## Important
-
-A model is not a substitute for actuarial judgment. The actuary must understand the data, assumptions, limitations, and business context.
-:::
-
-## Key Takeaways
-
--   Predictive modeling uses data to estimate future outcomes.
-
--   In P&C insurance, models are often used for pricing, underwriting, claims, and profitability analysis.
-
--   Frequency and severity are often modeled separately.
-
--   GLMs are common in actuarial pricing because they are interpretable and structured.
-
--   A useful model must be statistically sound and practically explainable.
-
-## Practice Problems
-
-::: {.callout-warning}
-## Exercise
-
-Give three examples of target variables that a P&C actuary might model.
-:::
-
-::: {.callout-warning}
-## Exercise
-
-Why might an actuary model claim frequency and claim severity separately?
-:::
-
-::: {.callout-warning}
-## Exercise
-
-Explain why interpretability is important in actuarial predictive modeling.
-:::

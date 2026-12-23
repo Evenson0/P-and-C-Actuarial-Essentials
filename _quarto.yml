@@ -4,6 +4,8 @@ project:
 book:
   title: "P&C Actuarial Essentials"
   author: "Evenson Auguste"
+  repo-url: https://github.com/Evenson0/P-and-C-Actuarial-Essentials
+  repo-actions: [edit]
   chapters:
     - index.qmd
     - 00-preface.qmd
@@ -19,5 +21,7 @@ format:
       light: cosmo
       dark: darkly
     toc: true
+    toc-depth: 3
+    include-after-body: practice.html
   pdf:
     documentclass: scrreprt

@@ -1,127 +1,79 @@
 # Data Visualization
 
-## Program Structure {#program-structure .unnumbered}
-
-::: {.callout-note}
-## Section Format
-
-This section corresponds to 1 SCORM module.
+::: {.leadcase}
+Urban policies generate more claims. Is that because the insurer covers more vehicles there, or because claims occur more often per vehicle-year?
 :::
 
-## Why Visualization Matters
+## Compare like with like
 
-Actuarial work often involves large datasets and uncertain results. Data visualization helps actuaries identify patterns, communicate insights, and explain results to non-technical audiences.
+Use the same observation period and loss definition for both segments. Dividing claim counts by vehicle-years gives a rate that can be compared across portfolios of different sizes.
 
-## Goals of Data Visualization
+| Segment | Claims | Vehicle-years | Claims per 100 vehicle-years |
+|:---|---:|---:|---:|
+| Urban | 320 | 4,000 | 8.00 |
+| Rural | 280 | 6,000 | 4.67 |
 
-A good actuarial visualization should:
+```{=html}
+<figure style="padding:1em;border:1px solid #7897;border-radius:10px">
+<strong>Claims per 100 vehicle-years</strong>
+<div style="margin:1em 0">Urban · 8.00<div style="width:80%;height:1.3em;background:#1683c4"></div></div>
+<div>Rural · 4.67<div style="width:46.67%;height:1.3em;background:#008779"></div></div>
+<figcaption>Both bars start at zero. The full width represents 10 claims per 100 vehicle-years.</figcaption>
+</figure>
+```
 
--   Show the main message clearly
+The urban segment accounts for 40% of exposure and just over half of claims. The difference warrants investigation. These totals alone cannot tell us whether traffic, vehicle mix or another factor explains it.
 
--   Avoid unnecessary complexity
+## Choose the display by question
 
--   Make comparisons easy
+| Question | Display | Check before sharing |
+|:---|:---|:---|
+| Which territory has the highest loss ratio? | Bar chart | Start the value axis at zero and show premium volume. |
+| How do payments develop? | Line chart | Compare accident years at the same age. |
+| Does severity vary with vehicle age? | Scatter plot | Identify extreme observations and overlapping points. |
+| How does frequency vary by territory and vehicle type? | Heatmap | Flag cells with little exposure. |
 
--   Support decision-making
+## When the average misleads
 
--   Reveal trends, outliers, or changes over time
+Urban and rural loss ratios are 90% and 55.38%. Their simple average is 72.69%. The portfolio ratio uses earned premium as the weight.
 
-## Common Chart Types
+$$
+\frac{1{,}080{,}000+720{,}000}{1{,}200{,}000+1{,}300{,}000}=72\%.
+$$
 
-### Bar Charts
+## Practice
 
-Bar charts are useful for comparing categories.
+::: {.practice data-key="B" data-unit=""}
 
-::: {.callout-important}
-## Bar Chart Use Case
+Which display makes it easiest to compare loss ratios for six named territories?
 
-A pricing actuary may use a bar chart to compare loss ratios across territories.
+1. A line connecting territories alphabetically
+2. A sorted bar chart with premium volume alongside
+3. A pie chart of the six ratios
+
+<details>
+<summary>Show solution</summary>
+
+**B** — Territories are categories. Sorting makes comparisons easier, and premium volume helps identify small segments. Ratios do not form parts of a whole.
+
+</details>
+
 :::
 
-### Line Charts
+::: {.practice data-key="C" data-unit=""}
 
-Line charts are useful for showing trends over time.
+Which display best shows the trend in monthly claim counts over three years?
 
-::: {.callout-important}
-## Line Chart Use Case
+1. One bar per year
+2. A pie chart by month
+3. A line chart with evenly spaced months
 
-A reserving actuary may use a line chart to show paid loss development by accident year.
+<details>
+<summary>Show solution</summary>
+
+**C** — The line preserves time order and seasonal patterns. If portfolio size changes, also examine claim frequency.
+
+</details>
+
 :::
 
-### Scatter Plots
-
-Scatter plots are useful for exploring relationships between two variables.
-
-::: {.callout-important}
-## Scatter Plot Use Case
-
-An actuary may use a scatter plot to study the relationship between vehicle age and claim severity.
-:::
-
-### Heatmaps
-
-Heatmaps are useful for showing patterns across two dimensions.
-
-::: {.callout-important}
-## Heatmap Use Case
-
-A pricing team may use a heatmap to compare claim frequency by territory and vehicle type.
-:::
-
-## Visualization in P&C Insurance
-
-Important P&C visualizations include:
-
--   Loss ratio by segment
-
--   Frequency by rating variable
-
--   Severity by claim type
-
--   Premium distribution
-
--   Claim development triangles
-
--   Rate change indications by territory
-
--   Model lift charts
-
-## Example: Loss Ratio by Segment
-
-::: center
-  Segment    Earned Premium   Incurred Losses   Loss Ratio
-  --------- ---------------- ----------------- ------------
-  A           \$1,000,000        \$650,000         65%
-  B           \$1,500,000       \$1,200,000        80%
-  C           \$2,000,000       \$1,900,000        95%
-:::
-
-::: {.callout-tip}
-## Interpretation
-
-Segment C has the highest loss ratio. This does not automatically mean the segment is bad, but it suggests that the pricing, underwriting, or claim experience should be investigated.
-:::
-
-## Key Takeaways
-
--   Visualization helps actuaries communicate complex results.
-
--   The best chart depends on the question being asked.
-
--   Visualizations should support interpretation, not decoration.
-
--   In P&C insurance, common visuals include loss ratio charts, trend charts, development triangles, and model diagnostics.
-
-## Practice Problems
-
-::: {.callout-warning}
-## Exercise
-
-Which chart type would you use to show loss ratio by territory? Explain why.
-:::
-
-::: {.callout-warning}
-## Exercise
-
-Which chart type would you use to show claim counts over time? Explain why.
-:::

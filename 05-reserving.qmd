@@ -1,146 +1,98 @@
 # Reserving
 
-## Program Structure {#program-structure .unnumbered}
-
-::: {.callout-note}
-## Section Format
-
-This section corresponds to 2 SCORM modules.
+::: {.leadcase}
+The portfolio shows 1.8 million dollars of estimated ultimate losses. Only 1.2 million has been paid. Where does the remaining estimate come from?
 :::
 
-## What Is Reserving?
+## Reconcile the claim amounts
 
-::: {.callout-note}
-## Reserving
+Pricing looks ahead to future coverage. Reserving estimates unpaid amounts for events that have already occurred. Here we use undiscounted claim amounts and exclude claim handling expenses.
 
-Reserving is the actuarial process of estimating the amount needed to pay claims that have already occurred but have not yet been fully settled.
+| Component | Dollars | Meaning |
+|:---|---:|:---|
+| Paid | 1,200,000 | Payments made by the valuation date |
+| Case reserves | 350,000 | Estimated future payments on individual reported claims |
+| Reported | 1,550,000 | Paid plus case reserves |
+| Broad IBNR | 250,000 | Estimated ultimate less reported |
+| Ultimate | 1,800,000 | Estimated final cost of the accident year |
+
+**IBNR** stands for incurred but not reported. In its narrow sense it covers unreported claims. The broader convention here also includes expected changes to estimates on known claims.
+
+$$
+\text{Unpaid}=1{,}800{,}000-1{,}200{,}000
+=350{,}000+250{,}000=600{,}000.
+$$
+
+Adding case reserves to reported losses would count them twice.
+
+## Read a paid development triangle
+
+Use a separate historical sample to estimate how payments develop. Each row groups claims by the year of the accident. Each column records cumulative payments in thousands of dollars at a given age. Blank cells represent future observations.
+
+| Accident year | 12 months | 24 months | 36 months | 48 months |
+|:---|---:|---:|---:|---:|
+| 2021 | 1,000 | 1,600 | 1,900 | 2,000 |
+| 2022 | 1,100 | 1,750 | 2,050 | |
+| 2023 | 1,250 | 1,900 | | |
+| 2024 | 1,400 | | | |
+
+The 2021 row shows 600 thousand dollars paid **during** the second year. The 24-month cell includes the first year's payments as well.
+
+## Estimate the next payment level
+
+The volume-weighted development factor uses only years observed at both ages.
+
+$$
+f_{12,24}=\frac{1600+1750+1900}{1000+1100+1250}
+=\frac{5250}{3350}\approx1.5672.
+$$
+
+Applying the unrounded factor to 2024 gives $1400\times5250/3350\approx2194.03$ thousand dollars at 24 months. This projects one step. Estimating ultimate losses would require the remaining development factors and an assumption about payments beyond 48 months.
+
+Faster settlements can increase early payments without changing the final cost. Check for changes in settlement speed, inflation and claim mix before applying a historical pattern.
+
+## Practice
+
+::: {.practice data-key="3800000" data-unit="USD"}
+
+Estimated ultimate losses are 10,000,000 dollars and paid losses are 6,200,000 dollars. How much remains unpaid?
+
+<details>
+<summary>Show solution</summary>
+
+**3800000 USD** — Subtract payments from the estimated ultimate. The result includes case reserves and broad IBNR.
+
+</details>
+
 :::
 
-When an insurer writes policies, claims may take months or years to be reported, evaluated, settled, and paid. Reserving helps the insurer estimate its unpaid claim liabilities.
+::: {.practice data-key="1.35" data-unit="factor"}
 
-## Important Reserving Terms
+Cumulative paid losses rise from 2,000,000 at 12 months to 2,700,000 at 24 months. Calculate the development factor.
 
-::: {.callout-note}
-## Paid Losses
+<details>
+<summary>Show solution</summary>
 
-Paid losses are claim amounts that have already been paid by the insurer.
+**1.35 factor** — Divide 2,700,000 by 2,000,000. The increase is 35%, so the factor is 1.35.
+
+</details>
+
 :::
 
-::: {.callout-note}
-## Case Reserves
+::: {.practice data-key="B" data-unit=""}
 
-Case reserves are estimates assigned to individual reported claims that have not yet been fully paid.
+Why exclude 2024 from both sums in the 12-to-24 factor?
+
+1. The most recent year is always unreliable.
+2. Its 24-month observation is unavailable.
+3. Its payment amount is unusually high.
+
+<details>
+<summary>Show solution</summary>
+
+**B** — The numerator and denominator must describe the same accident years. Adding 2024 only to the denominator would bias the factor downwards.
+
+</details>
+
 :::
 
-::: {.callout-note}
-## Reported Losses
-
-Reported losses are the sum of paid losses and case reserves. $$\text{Reported Losses} = \text{Paid Losses} + \text{Case Reserves}$$
-:::
-
-::: {.callout-note}
-## IBNR
-
-IBNR stands for incurred but not reported. It represents claim liabilities for events that have occurred but are not yet reflected in reported losses.
-:::
-
-## Ultimate Loss
-
-::: {.callout-note}
-## Ultimate Loss
-
-Ultimate loss is the final total amount expected to be paid for a group of claims after all claims are reported and settled.
-:::
-
-::: {.callout-note}
-## Unpaid Claim Estimate
-
-$$\text{Unpaid Claims}
-=
-\text{Ultimate Losses}
--
-\text{Paid Losses}$$
-:::
-
-## Development Triangles
-
-Development triangles are used to study how losses mature over time.
-
-::: center
-  Accident Year    12 Months   24 Months   36 Months   48 Months
-  --------------- ----------- ----------- ----------- -----------
-  2021               1,000       1,600       1,900       2,000
-  2022               1,100       1,750       2,050    
-  2023               1,250       1,900                
-  2024               1,400                            
-:::
-
-::: {.callout-tip}
-## Triangle Intuition
-
-Each row follows one accident year as losses develop over time. Older accident years have more mature information. Newer accident years are less developed and require more estimation.
-:::
-
-## Loss Development Factors
-
-::: {.callout-note}
-## Loss Development Factor
-
-A loss development factor estimates how losses grow from one maturity age to another. $$\text{Development Factor}
-=
-\frac{\text{Losses at Later Maturity}}{\text{Losses at Earlier Maturity}}$$
-:::
-
-::: {.callout-important}
-## Development Factor
-
-Suppose losses for an accident year are \$1,000,000 at 12 months and \$1,500,000 at 24 months.
-
-$$\text{Development Factor}
-=
-\frac{1,500,000}{1,000,000}
-=
-1.50$$
-
-This means losses increased by 50% between 12 months and 24 months.
-:::
-
-## Why Reserving Is Difficult
-
-Reserving is difficult because:
-
--   Claims may be reported late.
-
--   Claims may take a long time to settle.
-
--   Case reserves may be revised.
-
--   Inflation may affect claim costs.
-
--   Legal and social trends may change claim outcomes.
-
--   Historical patterns may not repeat exactly.
-
-## Key Takeaways
-
--   Reserving estimates unpaid claim liabilities.
-
--   Paid losses, case reserves, reported losses, IBNR, and ultimate losses are key reserving concepts.
-
--   Development triangles help actuaries estimate how losses mature over time.
-
--   Reserving requires both data analysis and actuarial judgment.
-
-## Practice Problems
-
-::: {.callout-warning}
-## Exercise
-
-An insurer estimates ultimate losses of \$10,000,000 and has already paid \$6,200,000. Estimate unpaid claims.
-:::
-
-::: {.callout-warning}
-## Exercise
-
-Losses are \$2,000,000 at 12 months and \$2,700,000 at 24 months. Calculate the 12-to-24 month development factor.
-:::

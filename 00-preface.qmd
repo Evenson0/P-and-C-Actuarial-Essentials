@@ -1,79 +1,13 @@
-# Preface {#preface .unnumbered}
+# Preface {.unnumbered}
 
-These notes are part of a personal exploration of property and casualty insurance and the work of P&C actuaries.
+I began these notes with a question I often hear from students. What does an actuary actually do with the data behind an insurance policy?
 
-The structure of this document is inspired by the *Student Central CAS P&C Actuarial Essentials Program: Summer Enhancements*. However, the content has been adapted, reorganized, and expanded according to my own understanding, actuarial background, technical skills, and learning objectives. The goal is not only to summarize concepts, but also to build a clear, practical, and pedagogical introduction to the P&C insurance field.
+The starting point was the *Student Central CAS P&C Actuarial Essentials Program: Summer Enhancements*. I have adapted the material to reflect my experience in actuarial pricing and the skills I use to check, interpret and explain insurance data.
 
-This document is written for students, actuarial candidates, and curious learners who want to understand how insurance works, how actuaries analyze risk, and how technical tools such as Excel, data visualization, pricing methods, reserving techniques, and predictive modeling are used in actuarial practice.
+## How to use this book
 
-## Purpose of These Notes {#purpose-of-these-notes .unnumbered}
+Follow the auto portfolio through chapters 2 to 6. All amounts in the case are fictional and expressed in dollars. Each chapter asks you to make a decision, show the calculation and explain one limitation.
 
-The purpose of these notes is to create a structured learning resource that connects foundational insurance concepts with practical actuarial reasoning. Throughout the document, the emphasis is placed on intuition, definitions, examples, formulas, and real-world interpretation.
+Try the exercises before opening **Show solution**. You can change an answer and check it again. For calculations, enter the number in the units shown beside the field.
 
-More specifically, these notes aim to:
-
--   introduce the basic principles of insurance and risk management;
-
--   explain the role of property and casualty insurance in society;
-
--   describe the work and career paths of P&C actuaries;
-
--   develop technical foundations useful in actuarial work, especially Excel skills;
-
--   show how data visualization can support actuarial communication and decision-making;
-
--   introduce the main ideas behind insurance pricing;
-
--   explain the purpose and intuition of reserving;
-
--   explore how predictive modeling is used in P&C actuarial practice;
-
--   connect mathematical and statistical ideas to practical insurance problems.
-
-## Learning Objectives {#learning-objectives .unnumbered}
-
-By the end of these notes, the reader should be able to:
-
--   **Understand** the concept of insurance and its role in managing risk, including the principles of indemnity and the law of large numbers.
-
--   **Apply** foundational insurance concepts to classify different types of risks and insurance carriers based on practical scenarios.
-
--   **Analyze** the perspectives of policyholders, insurers, regulators, and actuaries when discussing insurance practices, fraud, indemnity, and regulatory compliance.
-
--   **Explain** how actuaries use data, assumptions, and professional judgment to support pricing, reserving, and risk management decisions.
-
--   **Interpret** basic actuarial metrics such as claim frequency, claim severity, pure premium, loss ratio, expense ratio, and combined ratio.
-
--   **Recognize** the importance of technical tools such as spreadsheets, visualizations, and predictive models in modern P&C actuarial work.
-
-## Organization of the Document {#organization-of-the-document .unnumbered}
-
-The document is organized around six major themes:
-
-1.  **Foundations of Insurance and Careers in P&C**
-
-    This chapter introduces the basic ideas of insurance, the purpose of risk pooling, the role of insurance carriers, and the main career paths available to P&C actuaries.
-
-2.  **Technical Foundations: Excel Skills**
-
-    This chapter focuses on the spreadsheet skills needed to organize data, perform calculations, build checks, and communicate actuarial results clearly.
-
-3.  **Data Visualization**
-
-    This chapter explores how charts, tables, and visual summaries help actuaries identify patterns, explain results, and support business decisions.
-
-4.  **Insurance Pricing**
-
-    This chapter introduces core pricing concepts such as exposure, frequency, severity, pure premium, rate adequacy, rating variables, and indicated rate changes.
-
-5.  **Reserving**
-
-    This chapter presents the basic reserving framework, including paid losses, reported losses, case reserves, IBNR, ultimate losses, and development triangles.
-
-6.  **Predictive Modeling**
-
-    This chapter introduces how statistical models can be used to estimate risk, improve pricing segmentation, and support actuarial decision-making.
-
-## How to Read These Notes {#how-to-read-these-notes .unnumbered}
-
-These notes are designed to be read progressively. Each chapter introduces concepts in a simple way before moving toward more technical actuarial applications. The definitions provide terminology, the intuition boxes explain the ideas behind the formulas, and the examples show how the concepts appear in practice.
+*Evenson Auguste*

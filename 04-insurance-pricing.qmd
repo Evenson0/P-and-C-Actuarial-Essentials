@@ -1,173 +1,111 @@
 # Insurance Pricing
 
-## Program Structure {#program-structure .unnumbered}
-
-::: {.callout-note}
-## Section Format
-
-This section corresponds to 2 SCORM modules.
+::: {.leadcase}
+Suppose the insurer will cover another 10,000 vehicle-years. How much premium per vehicle-year would cover the projected claims and expenses?
 :::
 
-## What Is Insurance Pricing?
+## Decompose the loss cost
 
-::: {.callout-note}
-## Insurance Pricing
+Let $E$ denote exposure, $N$ the number of claims and $L$ total losses. For positive exposure and claim count,
 
-Insurance pricing is the process of estimating the premium needed to cover expected losses, expenses, risk, and profit provisions.
+$$
+\underbrace{\frac{L}{E}}_{\text{Pure premium}}
+=\underbrace{\frac{N}{E}}_{\text{Frequency}}
+\times\underbrace{\frac{L}{N}}_{\text{Severity}}.
+$$
+
+For our portfolio, 600 claims over 10,000 vehicle-years give 0.06 claims per vehicle-year. Dividing 1,800,000 dollars by 600 gives 3,000 dollars per claim. The product is **180 dollars per vehicle-year**. With zero claims, observed severity is undefined even though the observed loss cost is zero.
+
+## Explore the portfolio
+
+Change one assumption at a time. Doubling exposure alone doubles aggregate losses while leaving the pure premium unchanged.
+
+```{=html}
+<form id="losslab" class="leadcase">
+<label>Vehicle-years <input type="range" min="1000" max="50000" step="1000" value="10000"></label><br>
+<label>Claims per 100 vehicle-years <input type="range" min="0" max="25" step=".5" value="6"></label><br>
+<label>Dollars per claim <input type="range" min="500" max="10000" step="100" value="3000"></label>
+<p><output aria-live="polite"></output></p><button type="reset" class="btn btn-outline-primary">Reset assumptions</button>
+</form>
+<script>
+(()=>{
+const f=document.querySelector('#losslab'),sliders=[...f.querySelectorAll('input')];
+sliders.forEach(s=>s.after(document.createElement('strong')));
+function show(){
+const [e,r,s]=sliders.map(x=>+x.value),fmt=x=>x.toLocaleString('en-US',{maximumFractionDigits:2});
+sliders.forEach(x=>x.nextElementSibling.textContent=' '+fmt(+x.value));
+f.querySelector('output').textContent=fmt(e*r/100)+' expected claims · $'+fmt(e*r*s/100)+' total expected losses · $'+fmt(r*s/100)+' pure premium'
+}
+f.oninput=show;f.onreset=()=>setTimeout(show,0);show()
+})()
+</script>
+```
+
+## From experience to an indicated rate
+
+Assume past losses are fully developed and next year's severity will rise 5% with unchanged frequency. Projected losses are $180\times1.05=189$ dollars per vehicle-year. Add 15 dollars in fixed expenses. If variable expenses take 15% of premium and the target underwriting profit takes 5%, the indicated rate $R$ solves
+
+$$
+R=189+15+0.15R+0.05R,\qquad R=\frac{204}{0.80}=255.
+$$
+
+The current average premium is $2{,}500{,}000/10{,}000=250$ dollars. Assuming the same business mix and current rate level, the indication is $255/250-1=2\%$. This simplified calculation omits investment income and reinsurance.
+
+## Portfolio adequacy and individual prices
+
+A portfolio indication describes the average change. To decide how to distribute it, compare risk characteristics such as territory, vehicle type, limit and deductible. Check the volume behind each estimate. A high loss cost from one unusual claim may tell us little about next year.
+
+## Practice
+
+::: {.practice data-key="4.5" data-unit="per 100"}
+
+A second portfolio has 900 claims in 20,000 vehicle-years and losses of 4,500,000 dollars. Find claims per 100 vehicle-years.
+
+<details>
+<summary>Show solution</summary>
+
+**4.5 per 100** — 900 divided by 20,000 is 0.045. Multiply by 100 to express it on the requested scale.
+
+</details>
+
 :::
 
-The pricing actuary tries to answer a central question:
+::: {.practice data-key="5000" data-unit="USD per claim"}
 
-> What premium should be charged for this risk or group of risks?
+What is the average severity for those 900 claims?
 
-## Key Pricing Components
+<details>
+<summary>Show solution</summary>
 
-A simplified insurance premium may include:
+**5000 USD per claim** — Divide total losses of 4,500,000 by 900 claims.
 
--   Expected losses
+</details>
 
--   Loss adjustment expenses
-
--   Underwriting expenses
-
--   Reinsurance costs
-
--   Risk margin
-
--   Profit provision
-
-## Frequency and Severity
-
-::: {.callout-note}
-## Claim Frequency
-
-Claim frequency measures how often claims occur relative to an exposure base. $$\text{Frequency} = \frac{\text{Number of Claims}}{\text{Exposure}}$$
 :::
 
-::: {.callout-note}
-## Claim Severity
+::: {.practice data-key="225" data-unit="USD per vehicle-year"}
 
-Claim severity measures the average cost per claim. $$\text{Severity} = \frac{\text{Total Losses}}{\text{Number of Claims}}$$
+What is the pure premium for this second portfolio?
+
+<details>
+<summary>Show solution</summary>
+
+**225 USD per vehicle-year** — Divide 4,500,000 by 20,000, or multiply 0.045 by 5,000.
+
+</details>
+
 :::
 
-::: {.callout-note}
-## Pure Premium
+::: {.practice data-key="10" data-unit="%"}
 
-$$\text{Pure Premium} = \text{Frequency} \times \text{Severity}$$
+The current rate is 850 dollars and the indicated rate is 935 dollars. What percentage increase is indicated?
+
+<details>
+<summary>Show solution</summary>
+
+**10 %** — The change is 85 dollars. Divide by the current rate of 850 and multiply by 100.
+
+</details>
+
 :::
 
-## Example: Pure Premium
-
-::: {.callout-important}
-## Pure Premium Calculation
-
-Suppose an insurer observes:
-
--   10,000 earned exposures
-
--   600 claims
-
--   \$1,800,000 total losses
-
-The claim frequency is:
-
-$$\text{Frequency} = \frac{600}{10,000} = 0.06$$
-
-The claim severity is:
-
-$$\text{Severity} = \frac{1,800,000}{600} = 3,000$$
-
-The pure premium is:
-
-$$\text{Pure Premium} = 0.06 \times 3,000 = 180$$
-
-The expected loss cost is therefore \$180 per exposure.
-:::
-
-## Rate Adequacy
-
-::: {.callout-note}
-## Rate Adequacy
-
-A rate is adequate if it is expected to cover losses, expenses, and the required profit or risk margin.
-:::
-
-## Indicated Rate Change
-
-A simple indicated rate change can be written as:
-
-::: {.callout-note}
-## Indicated Rate Change
-
-$$\text{Indicated Rate Change}
-=
-\frac{\text{Indicated Rate}}{\text{Current Rate}} - 1$$
-:::
-
-::: {.callout-important}
-## Rate Change Indication
-
-Suppose the current average rate is \$1,000 and the indicated average rate is \$1,120.
-
-$$\text{Indicated Rate Change}
-=
-\frac{1,120}{1,000} - 1
-=
-0.12$$
-
-The indicated rate change is:
-
-$$12\%.$$
-:::
-
-## Rating Variables
-
-Rating variables are characteristics used to differentiate insurance premiums.
-
-Examples include:
-
--   Territory
-
--   Age of driver
-
--   Vehicle type
-
--   Prior claims history
-
--   Coverage limit
-
--   Deductible
-
--   Building characteristics
-
-::: {.callout-tip}
-## Pricing Intuition
-
-The goal of rating variables is not simply to charge different prices. The goal is to align premiums with expected risk while maintaining fairness, competitiveness, and regulatory acceptability.
-:::
-
-## Key Takeaways
-
--   Pricing estimates the premium needed to cover expected costs and target profit.
-
--   Frequency measures how often claims occur.
-
--   Severity measures how expensive claims are.
-
--   Pure premium combines frequency and severity.
-
--   Rating variables help differentiate risk.
-
-## Practice Problems
-
-::: {.callout-warning}
-## Exercise
-
-An insurer has 20,000 exposures, 900 claims, and total losses of \$4,500,000. Calculate the frequency, severity, and pure premium.
-:::
-
-::: {.callout-warning}
-## Exercise
-
-The current rate is \$850 and the indicated rate is \$935. Calculate the indicated rate change.
-:::

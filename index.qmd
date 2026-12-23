@@ -1,3 +1,33 @@
-# Welcome {.unnumbered}
+# Start here {.unnumbered}
 
-Independent study notes on property and casualty insurance and actuarial work. This evolving manuscript is not an official CAS publication.
+::: {.leadcase}
+**600 claims. 10,000 vehicle-years. How much should a policy cost?**
+
+Explore the work of property and casualty actuaries through one fictional auto portfolio. Follow the numbers from the first spreadsheet to a pricing decision.
+:::
+
+## Choose a chapter
+
+**01** &nbsp; [Foundations of Insurance and Careers in P&C](01-foundations-insurance-careers.qmd)  
+Decide which risks to insure and explore actuarial careers.
+
+**02** &nbsp; [Technical Foundations: Excel Skills](02-technical-foundations-excel.qmd)  
+Reconcile premiums and catch duplicate rows.
+
+**03** &nbsp; [Data Visualization](03-data-visualization.qmd)  
+See how exposure changes the story behind a chart.
+
+**04** &nbsp; [Insurance Pricing](04-insurance-pricing.qmd)  
+Adjust frequency and severity in a live calculator.
+
+**05** &nbsp; [Reserving](05-reserving.qmd)  
+Read a triangle and estimate outstanding payments.
+
+**06** &nbsp; [Predictive Modeling](06-predictive-modeling.qmd)  
+Find the prediction errors hidden behind a perfect total.
+
+## Practice as you read
+
+Choose an answer or enter a number, then press **Check answer**. Use **Show solution** when you want the reasoning. The chapter counter tracks correct answers while the page stays open.
+
+[Read the preface](00-preface.qmd) · [Begin with insurance](01-foundations-insurance-careers.qmd)
