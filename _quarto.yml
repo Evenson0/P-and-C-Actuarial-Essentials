@@ -1,0 +1,23 @@
+project:
+  type: book
+  output-dir: _book
+book:
+  title: "P&C Actuarial Essentials"
+  author: "Evenson Auguste"
+  chapters:
+    - index.qmd
+    - chapters/00-preface.qmd
+    - chapters/01-foundations-insurance-careers.qmd
+    - chapters/02-technical-foundations-excel.qmd
+    - chapters/03-data-visualization.qmd
+    - chapters/04-insurance-pricing.qmd
+    - chapters/05-reserving.qmd
+    - chapters/06-predictive-modeling.qmd
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+  pdf:
+    documentclass: scrreprt
