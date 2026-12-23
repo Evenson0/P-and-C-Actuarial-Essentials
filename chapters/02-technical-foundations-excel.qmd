@@ -1,0 +1,135 @@
+# Technical Foundations: Excel Skills
+
+## Program Structure {#program-structure .unnumbered}
+
+::: {.callout-note}
+## Section Format
+
+This section corresponds to 1 SCORM module.
+:::
+
+## Why Excel Matters in Actuarial Work
+
+Excel remains one of the most common tools used by actuaries. Even when advanced tools such as R, Python, SQL, or specialized actuarial software are used, Excel is still widely used for analysis, reconciliation, reporting, and communication.
+
+## Core Excel Skills
+
+Important Excel skills for actuarial work include:
+
+-   Organizing data in tables
+
+-   Using formulas consistently
+
+-   Building checks and controls
+
+-   Creating summaries
+
+-   Using pivot tables
+
+-   Applying filters
+
+-   Creating charts
+
+-   Documenting assumptions
+
+## Actuarial Data in Excel
+
+Typical actuarial datasets may contain:
+
+-   Policy identifiers
+
+-   Claim identifiers
+
+-   Accident dates
+
+-   Report dates
+
+-   Payment dates
+
+-   Premium amounts
+
+-   Paid losses
+
+-   Case reserves
+
+-   Exposure measures
+
+-   Rating variables
+
+## Basic Spreadsheet Controls
+
+::: {.callout-note}
+## Actuarial Control Principle
+
+A spreadsheet should not only calculate results. It should also make errors easier to detect.
+:::
+
+Common spreadsheet controls include:
+
+-   Total checks
+
+-   Row counts
+
+-   Reconciliation to source data
+
+-   Sign checks
+
+-   Missing value checks
+
+-   Version notes
+
+## Example: Loss Ratio Calculation
+
+::: {.callout-note}
+## Loss Ratio
+
+$$\text{Loss Ratio} = \frac{\text{Incurred Losses}}{\text{Earned Premium}}$$ where incurred losses are divided by earned premium.
+:::
+
+::: {.callout-important}
+## Simple Loss Ratio
+
+Suppose an insurer has earned premium of \$5,000,000 and incurred losses of \$3,600,000.
+
+$$\text{Loss Ratio} = \frac{3,600,000}{5,000,000} = 0.72$$
+
+Therefore, the loss ratio is:
+
+$$\text{Loss Ratio} = 72\%.$$
+:::
+
+## Good Spreadsheet Habits
+
+-   Separate inputs, calculations, and outputs.
+
+-   Use clear labels.
+
+-   Avoid hardcoding values inside formulas.
+
+-   Keep formulas consistent across rows and columns.
+
+-   Add checks to validate results.
+
+-   Document important assumptions.
+
+## Key Takeaways
+
+-   Excel is still central to practical actuarial work.
+
+-   A good actuarial spreadsheet should be clear, auditable, and controlled.
+
+-   Basic Excel skills support pricing, reserving, data analysis, and reporting.
+
+## Practice Problems
+
+::: {.callout-warning}
+## Exercise
+
+An insurer has earned premium of \$12,000,000 and incurred losses of \$8,100,000. Calculate the loss ratio.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+Give three examples of spreadsheet checks that could help detect errors in an actuarial analysis.
+:::
