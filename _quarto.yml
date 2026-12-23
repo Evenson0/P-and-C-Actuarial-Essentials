@@ -6,13 +6,13 @@ book:
   author: "Evenson Auguste"
   chapters:
     - index.qmd
-    - chapters/00-preface.qmd
-    - chapters/01-foundations-insurance-careers.qmd
-    - chapters/02-technical-foundations-excel.qmd
-    - chapters/03-data-visualization.qmd
-    - chapters/04-insurance-pricing.qmd
-    - chapters/05-reserving.qmd
-    - chapters/06-predictive-modeling.qmd
+    - 00-preface.qmd
+    - 01-foundations-insurance-careers.qmd
+    - 02-technical-foundations-excel.qmd
+    - 03-data-visualization.qmd
+    - 04-insurance-pricing.qmd
+    - 05-reserving.qmd
+    - 06-predictive-modeling.qmd
 format:
   html:
     theme:
