@@ -1,0 +1,135 @@
+\chapter{Predictive Modeling}
+
+\section*{Program Structure}
+\addcontentsline{toc}{section}{Program Structure}
+
+\begin{notebox}{Section Format}
+This section corresponds to 1 SCORM module.
+\end{notebox}
+
+\section{What Is Predictive Modeling?}
+
+\begin{definitionbox}{Predictive Modeling}
+Predictive modeling is the use of data and statistical methods to estimate future outcomes or expected values.
+\end{definitionbox}
+
+In \PC{} actuarial work, predictive modeling is often used to estimate claim frequency, claim severity, pure premium, retention, fraud risk, or claim outcomes.
+
+\section{Why Predictive Modeling Is Useful}
+
+Predictive modeling helps actuaries:
+
+\begin{itemize}
+    \item Understand risk drivers
+    \item Improve pricing segmentation
+    \item Estimate expected losses
+    \item Detect unusual patterns
+    \item Support underwriting decisions
+    \item Monitor portfolio profitability
+\end{itemize}
+
+\section{Common Modeling Targets}
+
+In insurance, the target variable is the outcome we want to predict.
+
+Examples include:
+
+\begin{itemize}
+    \item Claim count
+    \item Claim occurrence
+    \item Claim severity
+    \item Pure premium
+    \item Loss ratio
+    \item Policy renewal
+    \item Fraud indicator
+\end{itemize}
+
+\section{Features and Rating Variables}
+
+\begin{definitionbox}{Feature}
+A feature is an input variable used by a predictive model.
+\end{definitionbox}
+
+In insurance pricing, features may include:
+
+\begin{itemize}
+    \item Age of driver
+    \item Territory
+    \item Vehicle type
+    \item Prior claims
+    \item Coverage limit
+    \item Deductible
+    \item Building age
+    \item Credit-based insurance score, where permitted
+\end{itemize}
+
+\section{Modeling Frequency and Severity}
+
+A common actuarial approach is to model frequency and severity separately.
+
+\begin{formulabox}{Expected Loss Cost}
+\[
+\text{Expected Loss Cost}
+=
+\text{Expected Frequency}
+\times
+\text{Expected Severity}
+\]
+\end{formulabox}
+
+\begin{intuitionbox}{Why Separate Frequency and Severity?}
+The factors that affect whether a claim occurs may be different from the factors that affect how expensive the claim is. Modeling them separately can produce better actuarial insight.
+\end{intuitionbox}
+
+\section{Generalized Linear Models}
+
+\begin{definitionbox}{Generalized Linear Model}
+A generalized linear model, or GLM, is a statistical model that relates an expected outcome to explanatory variables through a link function.
+\end{definitionbox}
+
+GLMs are widely used in insurance pricing because they provide a balance between interpretability, flexibility, and statistical structure.
+
+\section{Model Evaluation}
+
+A predictive model should be evaluated using both statistical and business criteria.
+
+Important questions include:
+
+\begin{itemize}
+    \item Does the model predict well?
+    \item Are the results stable?
+    \item Are the variables reasonable?
+    \item Can the model be explained?
+    \item Does the model align with business and regulatory constraints?
+    \item Does the model improve decision-making?
+\end{itemize}
+
+\section{Actuarial Judgment}
+
+\begin{notebox}{Important}
+A model is not a substitute for actuarial judgment. The actuary must understand the data, assumptions, limitations, and business context.
+\end{notebox}
+
+\section{Key Takeaways}
+
+\begin{itemize}
+    \item Predictive modeling uses data to estimate future outcomes.
+    \item In \PC{} insurance, models are often used for pricing, underwriting, claims, and profitability analysis.
+    \item Frequency and severity are often modeled separately.
+    \item GLMs are common in actuarial pricing because they are interpretable and structured.
+    \item A useful model must be statistically sound and practically explainable.
+\end{itemize}
+
+\section{Practice Problems}
+
+\begin{exercisebox}
+Give three examples of target variables that a \PC{} actuary might model.
+\end{exercisebox}
+
+\begin{exercisebox}
+Why might an actuary model claim frequency and claim severity separately?
+\end{exercisebox}
+
+\begin{exercisebox}
+Explain why interpretability is important in actuarial predictive modeling.
+\end{exercisebox}

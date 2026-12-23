@@ -1,0 +1,173 @@
+# Insurance Pricing
+
+## Program Structure {#program-structure .unnumbered}
+
+::: {.callout-note}
+## Section Format
+
+This section corresponds to 2 SCORM modules.
+:::
+
+## What Is Insurance Pricing?
+
+::: {.callout-note}
+## Insurance Pricing
+
+Insurance pricing is the process of estimating the premium needed to cover expected losses, expenses, risk, and profit provisions.
+:::
+
+The pricing actuary tries to answer a central question:
+
+> What premium should be charged for this risk or group of risks?
+
+## Key Pricing Components
+
+A simplified insurance premium may include:
+
+-   Expected losses
+
+-   Loss adjustment expenses
+
+-   Underwriting expenses
+
+-   Reinsurance costs
+
+-   Risk margin
+
+-   Profit provision
+
+## Frequency and Severity
+
+::: {.callout-note}
+## Claim Frequency
+
+Claim frequency measures how often claims occur relative to an exposure base. $$\text{Frequency} = \frac{\text{Number of Claims}}{\text{Exposure}}$$
+:::
+
+::: {.callout-note}
+## Claim Severity
+
+Claim severity measures the average cost per claim. $$\text{Severity} = \frac{\text{Total Losses}}{\text{Number of Claims}}$$
+:::
+
+::: {.callout-note}
+## Pure Premium
+
+$$\text{Pure Premium} = \text{Frequency} \times \text{Severity}$$
+:::
+
+## Example: Pure Premium
+
+::: {.callout-important}
+## Pure Premium Calculation
+
+Suppose an insurer observes:
+
+-   10,000 earned exposures
+
+-   600 claims
+
+-   \$1,800,000 total losses
+
+The claim frequency is:
+
+$$\text{Frequency} = \frac{600}{10,000} = 0.06$$
+
+The claim severity is:
+
+$$\text{Severity} = \frac{1,800,000}{600} = 3,000$$
+
+The pure premium is:
+
+$$\text{Pure Premium} = 0.06 \times 3,000 = 180$$
+
+The expected loss cost is therefore \$180 per exposure.
+:::
+
+## Rate Adequacy
+
+::: {.callout-note}
+## Rate Adequacy
+
+A rate is adequate if it is expected to cover losses, expenses, and the required profit or risk margin.
+:::
+
+## Indicated Rate Change
+
+A simple indicated rate change can be written as:
+
+::: {.callout-note}
+## Indicated Rate Change
+
+$$\text{Indicated Rate Change}
+=
+\frac{\text{Indicated Rate}}{\text{Current Rate}} - 1$$
+:::
+
+::: {.callout-important}
+## Rate Change Indication
+
+Suppose the current average rate is \$1,000 and the indicated average rate is \$1,120.
+
+$$\text{Indicated Rate Change}
+=
+\frac{1,120}{1,000} - 1
+=
+0.12$$
+
+The indicated rate change is:
+
+$$12\%.$$
+:::
+
+## Rating Variables
+
+Rating variables are characteristics used to differentiate insurance premiums.
+
+Examples include:
+
+-   Territory
+
+-   Age of driver
+
+-   Vehicle type
+
+-   Prior claims history
+
+-   Coverage limit
+
+-   Deductible
+
+-   Building characteristics
+
+::: {.callout-tip}
+## Pricing Intuition
+
+The goal of rating variables is not simply to charge different prices. The goal is to align premiums with expected risk while maintaining fairness, competitiveness, and regulatory acceptability.
+:::
+
+## Key Takeaways
+
+-   Pricing estimates the premium needed to cover expected costs and target profit.
+
+-   Frequency measures how often claims occur.
+
+-   Severity measures how expensive claims are.
+
+-   Pure premium combines frequency and severity.
+
+-   Rating variables help differentiate risk.
+
+## Practice Problems
+
+::: {.callout-warning}
+## Exercise
+
+An insurer has 20,000 exposures, 900 claims, and total losses of \$4,500,000. Calculate the frequency, severity, and pure premium.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+The current rate is \$850 and the indicated rate is \$935. Calculate the indicated rate change.
+:::

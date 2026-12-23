@@ -1,0 +1,166 @@
+% ------------------------------------------------------------
+% Page setup
+% ------------------------------------------------------------
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\onehalfspacing
+
+% ------------------------------------------------------------
+% Math packages
+% ------------------------------------------------------------
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{mathtools}
+
+% ------------------------------------------------------------
+% Tables and lists
+% ------------------------------------------------------------
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{longtable}
+
+% ------------------------------------------------------------
+% Graphics and colors
+% ------------------------------------------------------------
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+
+% ------------------------------------------------------------
+% Hyperlinks
+% ------------------------------------------------------------
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!60!black,
+    urlcolor=blue!60!black,
+    citecolor=blue!60!black
+}
+
+% ------------------------------------------------------------
+% Boxes
+% ------------------------------------------------------------
+\usepackage[most]{tcolorbox}
+
+% Vivid professional palette
+\definecolor{DeepNavy}{HTML}{003B5C}
+\definecolor{BrightBlue}{HTML}{0077B6}
+\definecolor{TealGreen}{HTML}{008C72}
+\definecolor{FreshGreen}{HTML}{2EAD4B}
+\definecolor{SoftYellow}{HTML}{FFF3B0}
+\definecolor{WarmYellow}{HTML}{F9C74F}
+\definecolor{DeepPurple}{HTML}{6A4C93}
+\definecolor{BrightPurple}{HTML}{7B2CBF}
+\definecolor{CoralRed}{HTML}{D62828}
+\definecolor{LightBlue}{HTML}{E6F4FA}
+\definecolor{LightGreen}{HTML}{E8F8EF}
+\definecolor{LightPurple}{HTML}{F1E8FF}
+\definecolor{LightRed}{HTML}{FDECEC}
+\definecolor{LightTeal}{HTML}{E6FAF7}
+
+\tcbset{
+  enhanced,
+  breakable,
+  sharp corners,
+  boxrule=0.85pt,
+  left=9pt,
+  right=9pt,
+  top=9pt,
+  bottom=9pt,
+  before skip=12pt,
+  after skip=12pt,
+  fonttitle=\bfseries,
+  coltitle=white,
+  attach boxed title to top left={
+    xshift=8pt,
+    yshift=-2mm
+  },
+  boxed title style={
+    sharp corners,
+    boxrule=0pt,
+    left=7pt,
+    right=7pt,
+    top=3pt,
+    bottom=3pt
+  }
+}
+
+\newtcolorbox{definitionbox}[1]{
+  title={#1},
+  colback=LightBlue,
+  colframe=DeepNavy,
+  boxed title style={
+    colback=DeepNavy
+  }
+}
+
+\newtcolorbox{intuitionbox}[1]{
+  title={#1},
+  colback=LightGreen,
+  colframe=TealGreen,
+  boxed title style={
+    colback=TealGreen
+  }
+}
+
+\newtcolorbox{examplebox}[1]{
+  title={#1},
+  colback=SoftYellow,
+  colframe=WarmYellow,
+  boxed title style={
+    colback=WarmYellow
+  },
+  coltitle=black
+}
+
+\newtcolorbox{formulabox}[1]{
+  title={#1},
+  colback=LightPurple,
+  colframe=DeepPurple,
+  boxed title style={
+    colback=DeepPurple
+  }
+}
+
+\newtcolorbox{casestudybox}[1]{
+  title={#1},
+  colback=LightTeal,
+  colframe=FreshGreen,
+  boxed title style={
+    colback=FreshGreen
+  }
+}
+
+\newtcolorbox{notebox}[1]{
+  title={#1},
+  colback=LightBlue,
+  colframe=BrightBlue,
+  boxed title style={
+    colback=BrightBlue
+  }
+}
+
+\newtcolorbox{exercisebox}{
+  title={Exercise},
+  colback=LightRed,
+  colframe=CoralRed,
+  boxed title style={
+    colback=CoralRed
+  }
+}
+
+% ------------------------------------------------------------
+% Custom commands
+% ------------------------------------------------------------
+\newcommand{\PC}{P\&C}
+\newcommand{\LR}{\text{Loss Ratio}}
+\newcommand{\ER}{\text{Expense Ratio}}
+\newcommand{\CR}{\text{Combined Ratio}}
+\newcommand{\EP}{\text{Earned Premium}}
+\newcommand{\WP}{\text{Written Premium}}
+\newcommand{\IL}{\text{Incurred Losses}}
+\newcommand{\PE}{\text{Policyholder Equity}}

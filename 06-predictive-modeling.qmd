@@ -1,0 +1,169 @@
+# Predictive Modeling
+
+## Program Structure {#program-structure .unnumbered}
+
+::: {.callout-note}
+## Section Format
+
+This section corresponds to 1 SCORM module.
+:::
+
+## What Is Predictive Modeling?
+
+::: {.callout-note}
+## Predictive Modeling
+
+Predictive modeling is the use of data and statistical methods to estimate future outcomes or expected values.
+:::
+
+In P&C actuarial work, predictive modeling is often used to estimate claim frequency, claim severity, pure premium, retention, fraud risk, or claim outcomes.
+
+## Why Predictive Modeling Is Useful
+
+Predictive modeling helps actuaries:
+
+-   Understand risk drivers
+
+-   Improve pricing segmentation
+
+-   Estimate expected losses
+
+-   Detect unusual patterns
+
+-   Support underwriting decisions
+
+-   Monitor portfolio profitability
+
+## Common Modeling Targets
+
+In insurance, the target variable is the outcome we want to predict.
+
+Examples include:
+
+-   Claim count
+
+-   Claim occurrence
+
+-   Claim severity
+
+-   Pure premium
+
+-   Loss ratio
+
+-   Policy renewal
+
+-   Fraud indicator
+
+## Features and Rating Variables
+
+::: {.callout-note}
+## Feature
+
+A feature is an input variable used by a predictive model.
+:::
+
+In insurance pricing, features may include:
+
+-   Age of driver
+
+-   Territory
+
+-   Vehicle type
+
+-   Prior claims
+
+-   Coverage limit
+
+-   Deductible
+
+-   Building age
+
+-   Credit-based insurance score, where permitted
+
+## Modeling Frequency and Severity
+
+A common actuarial approach is to model frequency and severity separately.
+
+::: {.callout-note}
+## Expected Loss Cost
+
+$$\text{Expected Loss Cost}
+=
+\text{Expected Frequency}
+\times
+\text{Expected Severity}$$
+:::
+
+::: {.callout-tip}
+## Why Separate Frequency and Severity?
+
+The factors that affect whether a claim occurs may be different from the factors that affect how expensive the claim is. Modeling them separately can produce better actuarial insight.
+:::
+
+## Generalized Linear Models
+
+::: {.callout-note}
+## Generalized Linear Model
+
+A generalized linear model, or GLM, is a statistical model that relates an expected outcome to explanatory variables through a link function.
+:::
+
+GLMs are widely used in insurance pricing because they provide a balance between interpretability, flexibility, and statistical structure.
+
+## Model Evaluation
+
+A predictive model should be evaluated using both statistical and business criteria.
+
+Important questions include:
+
+-   Does the model predict well?
+
+-   Are the results stable?
+
+-   Are the variables reasonable?
+
+-   Can the model be explained?
+
+-   Does the model align with business and regulatory constraints?
+
+-   Does the model improve decision-making?
+
+## Actuarial Judgment
+
+::: {.callout-note}
+## Important
+
+A model is not a substitute for actuarial judgment. The actuary must understand the data, assumptions, limitations, and business context.
+:::
+
+## Key Takeaways
+
+-   Predictive modeling uses data to estimate future outcomes.
+
+-   In P&C insurance, models are often used for pricing, underwriting, claims, and profitability analysis.
+
+-   Frequency and severity are often modeled separately.
+
+-   GLMs are common in actuarial pricing because they are interpretable and structured.
+
+-   A useful model must be statistically sound and practically explainable.
+
+## Practice Problems
+
+::: {.callout-warning}
+## Exercise
+
+Give three examples of target variables that a P&C actuary might model.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+Why might an actuary model claim frequency and claim severity separately?
+:::
+
+::: {.callout-warning}
+## Exercise
+
+Explain why interpretability is important in actuarial predictive modeling.
+:::

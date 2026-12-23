@@ -1,0 +1,1055 @@
+# Foundations of Insurance and Careers in P&C
+
+## Chapter Overview {#chapter-overview .unnumbered}
+
+This chapter introduces the basic logic of insurance, the role of insurance in managing risk, and the property and casualty insurance landscape. It is organized around two main parts:
+
+1.  **Introduction to Insurance**
+
+2.  **Introduction to the Casualty Actuarial Society and P&C Insurance**
+
+## Learning Objectives {#learning-objectives .unnumbered}
+
+By the end of this chapter, the reader should be able to:
+
+-   explain the concept of insurance and its role in managing risk;
+
+-   describe indemnity and the law of large numbers;
+
+-   distinguish between frequency and severity;
+
+-   identify the main characteristics of an ideally insurable risk;
+
+-   classify basic risk management strategies;
+
+-   compare the perspectives of customers and insurers;
+
+-   distinguish property insurance from casualty insurance;
+
+-   describe admitted carriers and surplus lines carriers.
+
+## Introduction to Insurance
+
+### What Is Insurance?
+
+::: {.callout-note}
+## Insurance
+
+Insurance is a promise to indemnify the insured when an unfortunate financial event occurs.
+:::
+
+The insured pays a premium. In return, the insurer agrees to provide financial protection for covered losses, subject to the terms of the policy.
+
+::: {.callout-tip}
+## Core Idea
+
+Insurance does not prevent losses from happening. It reduces their financial impact by transferring part of the risk from the insured to the insurer.
+:::
+
+### Indemnity
+
+::: {.callout-note}
+## Indemnity
+
+Indemnity means restoring the insured to approximately the same financial position they were in before the loss, after deductibles or co-pays.
+:::
+
+The purpose of indemnity is compensation, not profit.
+
+::: {.callout-important}
+## Indemnity Example
+
+Suppose a policyholder has a covered auto loss of \$5,000 and a deductible of \$500. The insurance payment is:
+
+$$5,000 - 500 = 4,500.$$
+
+The insured is compensated for the covered loss, but is not placed in a better financial position than before the accident.
+:::
+
+### Knowledge Check: Indemnity
+
+::: {.callout-warning}
+## Exercise
+
+What does the term *indemnify* mean in the context of insurance?
+
+1.  To prevent a loss from occurring
+
+2.  To compensate the insured for a financial loss
+
+3.  To invest premiums for future growth
+
+4.  To avoid risky behavior
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: B
+
+To indemnify means to compensate the insured for a covered financial loss.
+:::
+
+### The Law of Large Numbers
+
+For one insured person, a loss is highly uncertain. An insurer cannot know with certainty whether that person will have a claim.
+
+For a large group of similar insureds, the average outcome becomes more predictable.
+
+::: {.callout-note}
+## Law of Large Numbers
+
+The law of large numbers states that, as the number of similar exposure units increases, the average observed result tends to move closer to the expected result.
+:::
+
+::: {.callout-important}
+## One Person vs. Many People
+
+For one driver, the insurer cannot predict whether an accident will happen this year.
+
+For 100,000 similar drivers, the insurer still cannot predict exactly who will have an accident, but it can estimate the total number of accidents more reliably.
+:::
+
+### Ideally Insurable Risk
+
+::: {.callout-note}
+## Ideally Insurable Risk
+
+An ideally insurable risk is a risk that is suitable for insurance because it can be measured, pooled, priced, and managed.
+:::
+
+The main characteristics of an ideally insurable risk are:
+
+-   **Pure risk:** the outcome is either a loss or no loss, not a speculative gain.
+
+-   **Fortuitous loss:** the loss is accidental or unexpected.
+
+-   **Large number of similar exposure units:** many similar risks exist.
+
+-   **Definite and measurable:** the loss can be identified and measured financially.
+
+-   **Independent and non-catastrophic:** losses do not all occur at the same time.
+
+-   **Affordable:** the premium is reasonable for the insured.
+
+::: {.callout-important}
+## Ideally Insurable Risk Example
+
+Personal auto insurance is close to an ideally insurable risk because there are many drivers, many similar vehicles, and enough historical data to estimate accidents and claim costs.
+
+A unique object with little or no comparable data is harder to insure because the insurer has less information to estimate the risk.
+:::
+
+### Knowledge Check: Pure Risk
+
+::: {.callout-warning}
+## Exercise
+
+Which of the following is considered a pure risk and therefore insurable?
+
+1.  Investing in the stock market
+
+2.  Starting a business
+
+3.  Driving a car
+
+4.  Selling products for profit
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: C
+
+Driving a car is a pure risk because the outcome is either a loss or no loss. The other choices involve speculative risk because they include the possibility of gain as well as loss.
+:::
+
+### Frequency and Severity
+
+A decision to buy insurance depends heavily on two dimensions of risk: frequency and severity.
+
+::: {.callout-note}
+## Frequency
+
+Frequency is the likelihood of an event occurring.
+:::
+
+::: {.callout-note}
+## Severity
+
+Severity is the financial impact associated with the outcome of an event.
+:::
+
+::: {.callout-important}
+## Frequency and Severity Example
+
+A small plumbing repair may be relatively frequent but not very severe.
+
+A major house fire may be rare, but its financial impact can be extremely severe.
+:::
+
+Insurance is especially valuable when a potential loss is severe enough that the insured would have difficulty paying for it alone.
+
+### Risk Management Responses
+
+Once frequency and severity are considered, an individual or organization can decide how to respond to a risk. Four common responses are risk acceptance, risk mitigation, risk avoidance, and risk transfer.
+
+::: {.callout-note}
+## Risk Acceptance
+
+Risk acceptance means keeping the risk and bearing the financial consequences if the loss occurs.
+:::
+
+::: {.callout-important}
+## Risk Acceptance Example
+
+A person buys a \$10 computer mouse and declines the warranty. If the mouse breaks, replacing it is usually more economical than buying warranty protection.
+:::
+
+::: {.callout-note}
+## Risk Mitigation
+
+Risk mitigation means taking actions to reduce the frequency or severity of a possible loss.
+:::
+
+::: {.callout-important}
+## Risk Mitigation Example
+
+A wet floor sign in a busy mall warns customers and staff about a slip hazard. The risk still exists, but the warning can reduce the likelihood of an accident.
+:::
+
+::: {.callout-note}
+## Risk Avoidance
+
+Risk avoidance means eliminating exposure to a risk by choosing not to engage in the risky activity.
+:::
+
+::: {.callout-important}
+## Risk Avoidance Example
+
+If a road is flooded, a driver may choose not to drive through it. By avoiding the road, the driver avoids the risk of vehicle damage or injury.
+:::
+
+::: {.callout-note}
+## Risk Transfer
+
+Risk transfer means shifting some or all of the financial consequences of a risk to another party.
+:::
+
+Insurance is a common form of risk transfer. The insured pays a premium, and the insurer agrees to cover certain losses according to the policy terms.
+
+::: {.callout-important}
+## Risk Transfer Example
+
+A driver buys auto insurance. The accident risk does not disappear, but part of the financial consequence of a covered accident is transferred to the insurer.
+:::
+
+### Risk Management Strategy Examples
+
+::: {.callout-warning}
+## Exercise
+
+You buy a \$10 computer mouse and decline the warranty.
+
+Which risk management strategy is the most appropriate?
+
+1.  Accept
+
+2.  Avoid
+
+3.  Mitigate
+
+4.  Transfer
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: Accept
+
+The financial impact of the mouse breaking is minimal, and replacing it is usually more economical than buying warranty protection.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+You place a wet floor sign in a busy mall.
+
+Which risk management strategy is the most appropriate?
+
+1.  Accept
+
+2.  Avoid
+
+3.  Mitigate
+
+4.  Transfer
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: Mitigate
+
+The sign does not eliminate the hazard, but it reduces the likelihood of slip-and-fall accidents by warning people about the risk.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+Given a rise in the frequency of hurricanes, an insurer stops selling homeowners coverage to coastal properties.
+
+Which risk management strategy is the most appropriate?
+
+1.  Accept
+
+2.  Avoid
+
+3.  Mitigate
+
+4.  Transfer
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: Avoid
+
+The insurer removes its exposure to coastal hurricane risk by choosing not to write coverage in those areas.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+You buy auto insurance for your vehicle.
+
+Which risk management strategy is the most appropriate?
+
+1.  Accept
+
+2.  Avoid
+
+3.  Mitigate
+
+4.  Transfer
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: Transfer
+
+By buying auto insurance, the policyholder transfers part of the financial consequences of a covered accident to the insurer.
+:::
+
+### Knowledge Check: Low-Frequency, Low-Severity Risk
+
+::: {.callout-warning}
+## Exercise
+
+Which risk management strategy is most appropriate for a low-frequency, low-severity event?
+
+1.  Accept the risk
+
+2.  Avoid the risk
+
+3.  Transfer the risk
+
+4.  Mitigate the risk
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: A
+
+A low-frequency, low-severity event is usually a good candidate for risk acceptance because the event is unlikely and the financial impact is small.
+:::
+
+### Customers, Insurers, and Regulation
+
+From the customer's perspective, insurance depends on trust. The customer pays a premium before knowing whether a claim will occur and expects the insurer to pay valid claims according to the policy.
+
+Common customer concerns include:
+
+-   Will the insurer pay if I have a claim?
+
+-   What happens if the insurer refuses to pay?
+
+-   Will the insurer be solvent when I need it?
+
+-   Is the insurer treating policyholders fairly?
+
+::: {.callout-note}
+## Solvency
+
+Solvency means that an insurer has enough financial resources to meet its obligations, including the payment of claims.
+:::
+
+Insurance regulation helps define the responsibilities of insurers and protect policyholders from unfair practices.
+
+::: {.callout-note}
+## Insurance Regulation
+
+Insurance regulation refers to the rules and oversight mechanisms used to supervise insurance companies and insurance markets.
+:::
+
+Regulation may address insurer solvency, policy forms, claims handling, rate approval, and market conduct.
+
+### The Insurer's Perspective
+
+The insurer must manage the insurance pool so that valid claims can be paid and the system remains financially sustainable.
+
+::: {.callout-note}
+## Fraud
+
+Fraud occurs when someone intentionally misrepresents information or creates a false claim in order to receive an insurance benefit.
+:::
+
+::: {.callout-note}
+## Loss Sharing
+
+Loss sharing means spreading the cost of losses across a group of insureds through the pooling of premiums.
+:::
+
+The insurer must pay valid claims, control fraud, respect the principle of indemnity, and maintain a fair loss-sharing system.
+
+### Knowledge Check: Deductibles and No-Claim Bonuses
+
+::: {.callout-warning}
+## Exercise
+
+Why do insurance companies use deductibles and no-claim bonuses?
+
+1.  To increase profits
+
+2.  To encourage policyholders to file more claims
+
+3.  To reduce underwriting costs
+
+4.  To promote safe behavior and reduce moral hazard
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: D
+
+Deductibles and no-claim bonuses help align the policyholder's incentives with the insurer's interest in reducing losses. They can reduce moral hazard by encouraging policyholders to remain careful.
+:::
+
+### What Is P&C Insurance?
+
+P&C insurance stands for *Property and Casualty insurance*. It protects individuals, businesses, and organizations against financial losses related to property damage and legal liability.
+
+### Property Insurance
+
+::: {.callout-note}
+## Property Insurance
+
+Property insurance provides protection for things the insured owns.
+:::
+
+Property insurance covers damage to, loss of, or destruction of owned property. This may include cars, houses, personal belongings, artwork, or other valuable items.
+
+::: {.callout-important}
+## Property Insurance Examples
+
+Examples of property-related exposures include:
+
+-   a car damaged in an accident;
+
+-   a house damaged by fire or wind;
+
+-   artwork stolen or damaged;
+
+-   valuable personal property requiring special coverage.
+:::
+
+### Casualty Insurance
+
+::: {.callout-note}
+## Casualty Insurance
+
+Casualty insurance provides protection against legal liability resulting from damage or injury caused to others.
+:::
+
+Casualty insurance protects the insured when they may be legally responsible for harm, injury, or damage affecting another person or organization.
+
+::: {.callout-important}
+## Casualty Insurance Examples
+
+Examples of casualty-related exposures include:
+
+-   workers compensation;
+
+-   medical malpractice;
+
+-   comprehensive personal liability;
+
+-   cyber liability;
+
+-   personal umbrella liability coverage.
+:::
+
+::: {.callout-tip}
+## Property vs. Casualty
+
+**Property insurance** protects things the insured owns.
+
+**Casualty insurance** protects against legal responsibility for damage or injury involving others.
+:::
+
+### Types of Insurance Carriers
+
+Insurance carriers can operate under different regulatory frameworks. Two important categories are admitted carriers and surplus lines carriers.
+
+### Admitted Carriers
+
+::: {.callout-note}
+## Admitted Carrier
+
+An admitted carrier is an insurance company licensed by a state's Department of Insurance and subject to that state's insurance regulations.
+:::
+
+Admitted carriers must generally file rates with the state, and those rates must be approved before use. If an admitted carrier becomes insolvent, outstanding claims may be protected through a state guarantee fund.
+
+### Surplus Lines Carriers
+
+::: {.callout-note}
+## Surplus Lines Carrier
+
+A surplus lines carrier provides coverage outside the standard admitted market and is subject to less stringent state regulation.
+:::
+
+Surplus lines carriers are not required to file rates with the state in the same way admitted carriers are. This gives them more flexibility, especially for risks that are difficult to insure in the standard market.
+
+If a surplus lines carrier becomes insolvent, policyholders may not have the same guarantee fund protection.
+
+::: center
+  **Admitted Carrier**                                                         **Surplus Lines Carrier**
+  ---------------------------------------------------------------------------- -----------------------------------------------------------------------------------
+  Must follow state insurance regulations.                                     Subject to less stringent state regulation.
+  Must file rates with the state, and rates generally require approval.        Not required to file rates in the same way.
+  May have state guarantee fund protection if the insurer becomes insolvent.   May not have the same guarantee fund protection if the insurer becomes insolvent.
+:::
+
+### Admitted Lines: What Do They Sell?
+
+Admitted lines generally cover risks that are common, relatively standardized, and supported by a large amount of data.
+
+::: {.callout-important}
+## Examples of Admitted Lines
+
+Examples of admitted lines may include:
+
+-   homeowners insurance;
+
+-   personal auto insurance;
+
+-   motorcycle insurance.
+:::
+
+### Surplus Lines: What Do They Sell?
+
+Surplus lines generally cover risks that are non-standard, unusual, or difficult to place in the admitted market.
+
+-   **Non-standard risks:** risks with unusual underwriting characteristics.
+
+-   **Unique risks:** risks for which admitted carriers do not offer a filed policy form or rate.
+
+-   **Capacity risks:** risks where the insured seeks a higher level of coverage than most insurers are willing to provide.
+
+::: {.callout-important}
+## Surplus Lines Example
+
+A collection of rare or classic vehicles may require specialized coverage because the vehicles are unusual, valuable, and difficult to price using standard auto insurance forms.
+:::
+
+### Knowledge Check: Surplus Lines Carriers
+
+::: {.callout-warning}
+## Exercise
+
+What distinguishes a surplus lines carrier from an admitted carrier?
+
+1.  Surplus lines carriers cover unique or hard-to-insure risks.
+
+2.  Surplus lines carriers offer lower premiums.
+
+3.  Surplus lines carriers are regulated more strictly.
+
+4.  Surplus lines carriers are backed by state guarantee funds.
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: A
+
+Surplus lines carriers generally provide coverage for unique, non-standard, or hard-to-insure risks that may not fit the admitted market.
+:::
+
+### Insurance Process: How Is Business Placed?
+
+Insurance coverage can be placed through different distribution paths depending on the type of risk and the market in which coverage is available.
+
+For standard risks, the insurance buyer may obtain coverage through an admitted carrier, either directly or through a retail agent. For non-standard or difficult-to-place risks, the retail agent may work with a managing general agent or broker to access the surplus lines market.
+
+::: {.callout-note}
+## Insurance Buyer
+
+The insurance buyer is the individual or organization seeking insurance coverage.
+:::
+
+::: {.callout-note}
+## Retail Agent
+
+A retail agent works directly with the insurance buyer and helps place coverage with an insurer or through another insurance intermediary.
+:::
+
+::: {.callout-note}
+## Managing General Agent
+
+A managing general agent, or MGA, is an intermediary that may have authority to underwrite, quote, bind, or place business on behalf of insurers.
+:::
+
+::: center
+  **Step**   **Standard Market**                 **Surplus Lines Market**
+  ---------- ----------------------------------- ----------------------------------------------
+  1          Insurance buyer                     Insurance buyer
+  2          Retail agent or direct placement    Retail agent
+  3          Admitted carrier                    Managing general agent or broker
+  4          Policy issued by admitted carrier   Coverage placed with a surplus lines carrier
+:::
+
+### What Are the Exposures?
+
+::: {.callout-note}
+## Exposure
+
+An exposure is a person, object, activity, or organization that is subject to a potential loss.
+:::
+
+In insurance, the exposure is the unit or source of risk that may generate a claim.
+
+::: {.callout-important}
+## Examples of Exposures
+
+Examples of exposures include:
+
+-   a restaurant, such as McDonald's;
+
+-   a medical marijuana dispensary;
+
+-   a hole-in-one contest with a \$1 million prize;
+
+-   a pet covered by pet insurance;
+
+-   a Toyota dealership;
+
+-   vehicles covered under commercial auto insurance.
+:::
+
+The exposure helps determine what type of insurance coverage is needed. A restaurant, a dealership, a pet, and a commercial vehicle do not create the same risks, so they are not insured in the same way.
+
+## Introduction to the Casualty Actuarial Society and P&C Insurance
+
+### Casualty Actuarial Society
+
+::: {.callout-note}
+## Casualty Actuarial Society
+
+The Casualty Actuarial Society, or CAS, is an actuarial organization focused on property and casualty risks.
+:::
+
+The CAS plays an important role in the education, credentialing, and professional development of P&C actuaries. Its focus is on risks related to property damage, legal liability, accidents, and other non-life insurance exposures.
+
+The organization has a long history of training property and casualty actuaries and supporting the actuarial profession through credentials, research, professional insights, and a worldwide network of members.
+
+-   The CAS focuses exclusively on P&C risks.
+
+-   It has more than 110 years of experience in training property and casualty actuaries.
+
+-   It has more than 11,000 members worldwide.
+
+-   It provides credentials, professional insights, and a network for actuaries working with property and casualty risk.
+
+### A Global Society
+
+The CAS is a global actuarial society, although most of its membership is concentrated in North America.
+
+The geographic distribution shown in this module is:
+
+::: center
+  **Region**            **Share of Members**
+  -------------------- ----------------------
+  United States                 80%
+  Canada                        13%
+  Asia                           4%
+  Europe and Bermuda             2%
+  All Other                      1%
+:::
+
+This distribution shows that the CAS has a strong presence in the United States and Canada, while also maintaining an international membership.
+
+::: {.callout-tip}
+## Interpretation
+
+The CAS is especially important in the North American property and casualty actuarial profession, but its network extends beyond North America. This matters because P&C risks, insurance markets, and actuarial methods are increasingly global.
+:::
+
+### What Is an Actuary?
+
+::: {.callout-note}
+## Actuary
+
+An actuary is a business professional who deals with the financial impact of risk and uncertainty.
+:::
+
+Actuaries analyze, measure, and manage the financial implications of future risks. Their work helps organizations make decisions when outcomes are uncertain and future costs are not known with certainty.
+
+In practice, actuaries often use data, models, assumptions, and professional judgment to estimate possible future outcomes and communicate those results to decision-makers.
+
+-   They analyze financial risks and uncertainty.
+
+-   They measure the possible cost of future events.
+
+-   They develop and validate models.
+
+-   They communicate results to support decision-making.
+
+::: {.callout-tip}
+## Actuarial Role
+
+An actuary does not simply calculate numbers. The actuary translates uncertain future events into financial information that can guide business decisions.
+:::
+
+### The Role of Actuaries
+
+Actuaries work on problems where future financial outcomes are uncertain. In P&C insurance, three important areas are pricing, reserving, and data analytics.
+
+#### Pricing
+
+::: {.callout-note}
+## Pricing
+
+Pricing is the process of determining the cost to transfer risk.
+:::
+
+The fundamental pricing question is:
+
+> I want to transfer risk. How much should it cost, and how much should the insurer charge?
+
+Pricing requires understanding what makes something risky and whether the risk can be measured well enough to charge an adequate premium.
+
+::: {.callout-important}
+## Pricing Example
+
+Auto insurance may cover bodily injury, property damage, or medical payments. The pricing actuary helps estimate how much the insurer should charge for taking on these risks.
+:::
+
+#### Reserving
+
+::: {.callout-note}
+## Reserving
+
+Reserving is the process of setting aside money for future claim payments.
+:::
+
+The fundamental reserving question is:
+
+> How much money does the insurer need to reserve for unpaid claim costs?
+
+Reserves are often one of the largest liabilities for insurers. Their purpose is to support solvency and ensure the insurer can pay promised claims.
+
+#### Data Analytics
+
+::: {.callout-note}
+## Data Analytics
+
+Data analytics is the use of data and models to generate insights that support actuarial decisions.
+:::
+
+In P&C insurance, data analytics supports pricing and reserving decisions. It can also help with claims operations and other business problems.
+
+The fundamental data analytics question is:
+
+> What additional insights can help improve pricing, reserving, and claims operations?
+
+Better analytics can help reduce operational costs and improve the accuracy of pricing and reserving decisions.
+
+::: {.callout-tip}
+## Actuarial Work
+
+Pricing estimates the cost of transferring risk. Reserving estimates the money needed for claims that must still be paid. Data analytics supports both by improving the quality of the information used in decision-making.
+:::
+
+#### Pricing Scenario
+
+::: {.callout-warning}
+## Exercise
+
+You are pricing an auto insurance policy.
+
+Which factors should you consider?
+
+1.  Vehicle safety features
+
+2.  Driving history
+
+3.  Customer's favorite color
+
+4.  Location where the car is primarily driven
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: A, B, and D
+
+The relevant factors are **vehicle safety features**, **driving history**, and **location where the car is primarily driven**.
+
+These variables may help explain the expected cost of future claims. Vehicle safety features may affect the likelihood or severity of accidents. Driving history can provide information about past risk behavior. Location can matter because traffic, road conditions, theft rates, weather, and accident patterns may vary by area.
+
+The customer's favorite color is not a relevant pricing factor because it does not provide meaningful information about the expected insurance loss.
+:::
+
+### Where Do Actuaries Work?
+
+Actuaries work in several industries where financial risk, uncertainty, and long-term obligations must be measured and managed.
+
+::: {.callout-note}
+## Actuarial Work
+
+Actuarial work applies mathematics, statistics, business knowledge, and professional judgment to problems involving risk and uncertainty.
+:::
+
+Common areas of actuarial work include:
+
+-   **Insurance industry:**
+
+    -   property and casualty insurance;
+
+    -   life insurance and annuities;
+
+    -   health benefits.
+
+-   **Financial services industry:**
+
+    -   banks, investments, and risk management;
+
+    -   mergers and acquisitions;
+
+    -   retirement benefits.
+
+-   **Government:**
+
+    -   social security;
+
+    -   regulation of insurance companies.
+
+-   **Other areas:**
+
+    -   reinsurance;
+
+    -   consulting;
+
+    -   insurtech;
+
+    -   academia.
+
+::: {.callout-tip}
+## Career Perspective
+
+Actuaries are not limited to insurance companies. They can work anywhere organizations need to understand uncertain future costs, manage financial risk, or make decisions based on quantitative analysis.
+:::
+
+### Distribution of Actuarial Work
+
+The module also presents a distribution of where actuaries work. The largest share is in property and casualty insurance.
+
+::: center
+  **Area**                                       **Share**
+  --------------------------------------------- -----------
+  Property-casualty insurance                       50%
+  Consultants                                       12%
+  Organizations serving insurance or business       10%
+  Retired                                           9%
+  Reinsurance                                       8%
+  Brokers and agents                                3%
+  Other                                             3%
+  Academic                                          2%
+  Government                                        1%
+  Life, accident, and health insurance              1%
+:::
+
+This distribution shows that property and casualty insurance is a major area of actuarial employment. Consulting, reinsurance, organizations serving insurance or business, and brokers or agents also represent important areas where actuarial skills are used.
+
+::: {.callout-tip}
+## Interpretation
+
+The actuarial profession is not limited to one type of employer. However, within the CAS context, property and casualty insurance is the central area of practice.
+:::
+
+### What Do Property and Casualty Actuaries Do?
+
+Property and casualty actuaries work on risks related to property damage, liability, accidents, and other non-life and non-health insurance exposures.
+
+Their work covers several areas of practice, including ratemaking, reserving, reinsurance, predictive modeling, enterprise risk management, cyber insurance, and insurtech.
+
+-   **Ratemaking:** estimating appropriate insurance rates for different risks.
+
+-   **Reserving:** estimating the money needed to pay future claim obligations.
+
+-   **Reinsurance:** analyzing the transfer of risk from one insurer to another.
+
+-   **Predictive modeling:** using data and statistical models to better understand risk.
+
+-   **Enterprise risk management:** identifying and managing risks across an organization.
+
+-   **Cyber insurance:** analyzing risks related to digital systems, data breaches, and cyber events.
+
+-   **Tech firms and insurtech:** applying actuarial and analytical skills in technology-driven insurance environments.
+
+::: {.callout-tip}
+## Scope of P&C Actuarial Work
+
+A simple way to think about P&C actuarial work is that it covers many risks outside of life and health insurance. The actuary helps measure, price, manage, and communicate the financial impact of those risks.
+:::
+
+### What Skills Are Needed?
+
+Actuarial work requires both technical skills and business skills. Actuaries must be able to analyze risk, build models, solve problems, and communicate results clearly.
+
+Important skills include:
+
+-   **Analytical and problem-solving skills:** actuaries work with uncertainty, data, and complex financial questions.
+
+-   **Project management skills:** actuarial work often involves deadlines, multiple stakeholders, and structured deliverables.
+
+-   **Business translation:** actuaries must translate technical analyses into practical business decisions.
+
+-   **Communication and presentation skills:** results often need to be explained to non-technical audiences.
+
+-   **Computer and programming skills:** actuaries use tools such as spreadsheets, statistical software, databases, and programming languages.
+
+-   **Industry and statistical knowledge:** actuaries need to understand both statistical methods and the insurance business context.
+
+::: {.callout-tip}
+## Actuarial Skill Set
+
+A strong actuary is not only good at mathematics. The actuary must connect analysis, technology, business judgment, and communication.
+:::
+
+### Factors That Impact Actuarial Work
+
+Actuarial work is affected by changes in society, technology, the economy, and the physical environment. Because actuaries measure and manage future risk, they must pay attention to emerging trends that can change the frequency, severity, or nature of losses.
+
+Important factors include:
+
+-   **Climate risk and weather volatility:** changes in weather patterns can affect property damage, catastrophe losses, and insurance affordability.
+
+-   **Population shifts to hazard-prone areas:** when more people move into areas exposed to floods, wildfires, hurricanes, or other hazards, potential insured losses can increase.
+
+-   **Technology and social change:** social media, automated vehicles, and healthcare developments can create new data sources, new behaviors, and new risks.
+
+-   **Cyber risk:** digital systems, data breaches, and cyber attacks create new insurance exposures.
+
+-   **Pandemics:** events such as COVID-19 can affect insurance claims, business operations, economic activity, and risk assumptions.
+
+-   **Internet of things and big data:** connected devices and large datasets can improve risk measurement but also create new analytical and privacy challenges.
+
+-   **Predictive models:** increasingly sophisticated models can support pricing, reserving, underwriting, and claims decisions.
+
+-   **Emerging risks and terrorism:** new or changing threats can create losses that are difficult to estimate using historical data alone.
+
+-   **Globalization of business:** risks can spread across countries, markets, and supply chains.
+
+::: {.callout-tip}
+## Actuarial Perspective
+
+Actuarial work changes as risk changes. The actuary must understand not only historical data, but also new trends that may affect future losses.
+:::
+
+### Current Issues in P&C Actuarial Work
+
+P&C actuaries often work on current and emerging issues. These issues can affect insurance coverage, pricing, reserving, risk management, and the way insurers use data.
+
+Examples of current issues include:
+
+-   **Cyber crime and cyber insurance:** understanding losses related to digital attacks, data breaches, and cyber risk.
+
+-   **Wildfires:** studying how wildfire risk creates property losses and how those losses can be mitigated.
+
+-   **Automation and self-driving cars:** analyzing how vehicle automation may change accident frequency, severity, and liability.
+
+-   **Data safety:** considering how insurers collect, store, protect, and use sensitive data.
+
+-   **Telematics:** using driving behavior data to better understand risk.
+
+-   **Increasing claim costs:** studying why claims become more expensive over time and how this affects insurance pricing and reserving.
+
+::: {.callout-tip}
+## Current Issues
+
+P&C actuarial work is closely connected to real-world changes. When technology, climate, behavior, or claim costs change, actuaries must update how they measure and manage risk.
+:::
+
+### Scenario: Climate Risk for Homeowners
+
+::: {.callout-warning}
+## Exercise
+
+You are evaluating climate risk for homeowners.
+
+Which factor should you analyze first?
+
+1.  Analyze wildfire data in high-risk areas
+
+2.  Review customer demographics
+
+3.  Look at telematics data from cars
+
+4.  Evaluate cyber risk claims
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: A
+
+The correct answer is **(A)**.
+
+For homeowners insurance, climate risk is closely related to property exposure. If the concern is wildfire risk, the actuary should first analyze wildfire data in high-risk areas.
+
+Customer demographics, telematics data, and cyber claims may be useful in other contexts, but they are not the most direct starting point for evaluating wildfire-related homeowners risk.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+How can actuaries and insurers help reduce wildfire risk for homeowners?
+
+1.  Encourage safety measures like defensible space and fire-resistant materials
+
+2.  Focus only on past claims data
+
+3.  Avoid offering insurance in wildfire-prone areas
+:::
+
+::: {.callout-tip collapse="true"}
+## Answer: A
+
+The correct answer is **(A)**.
+
+Actuaries and insurers can help reduce wildfire risk by encouraging mitigation measures, such as defensible space around the property and the use of fire-resistant materials.
+
+Focusing only on past claims data is too limited because wildfire risk can change over time. Avoiding wildfire-prone areas may reduce the insurer's exposure, but it does not directly help homeowners reduce their risk.
+:::
+
+### Why CAS?
+
+The CAS emphasizes both tangible and intangible elements that make the organization distinct within the actuarial profession.
+
+-   **Tangibles:**
+
+    -   depth of training;
+
+    -   salaries;
+
+    -   employment opportunities.
+
+-   **Intangibles:**
+
+    -   industry leadership;
+
+    -   culture and community;
+
+    -   spirit of volunteerism;
+
+    -   core values.
+
+::: {.callout-tip}
+## CAS Perspective
+
+The CAS value proposition is not only based on credentials and employment outcomes. It also includes professional community, industry involvement, volunteerism, and shared values within the property and casualty actuarial field.
+:::

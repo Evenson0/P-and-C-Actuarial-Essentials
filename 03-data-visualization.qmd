@@ -1,0 +1,127 @@
+# Data Visualization
+
+## Program Structure {#program-structure .unnumbered}
+
+::: {.callout-note}
+## Section Format
+
+This section corresponds to 1 SCORM module.
+:::
+
+## Why Visualization Matters
+
+Actuarial work often involves large datasets and uncertain results. Data visualization helps actuaries identify patterns, communicate insights, and explain results to non-technical audiences.
+
+## Goals of Data Visualization
+
+A good actuarial visualization should:
+
+-   Show the main message clearly
+
+-   Avoid unnecessary complexity
+
+-   Make comparisons easy
+
+-   Support decision-making
+
+-   Reveal trends, outliers, or changes over time
+
+## Common Chart Types
+
+### Bar Charts
+
+Bar charts are useful for comparing categories.
+
+::: {.callout-important}
+## Bar Chart Use Case
+
+A pricing actuary may use a bar chart to compare loss ratios across territories.
+:::
+
+### Line Charts
+
+Line charts are useful for showing trends over time.
+
+::: {.callout-important}
+## Line Chart Use Case
+
+A reserving actuary may use a line chart to show paid loss development by accident year.
+:::
+
+### Scatter Plots
+
+Scatter plots are useful for exploring relationships between two variables.
+
+::: {.callout-important}
+## Scatter Plot Use Case
+
+An actuary may use a scatter plot to study the relationship between vehicle age and claim severity.
+:::
+
+### Heatmaps
+
+Heatmaps are useful for showing patterns across two dimensions.
+
+::: {.callout-important}
+## Heatmap Use Case
+
+A pricing team may use a heatmap to compare claim frequency by territory and vehicle type.
+:::
+
+## Visualization in P&C Insurance
+
+Important P&C visualizations include:
+
+-   Loss ratio by segment
+
+-   Frequency by rating variable
+
+-   Severity by claim type
+
+-   Premium distribution
+
+-   Claim development triangles
+
+-   Rate change indications by territory
+
+-   Model lift charts
+
+## Example: Loss Ratio by Segment
+
+::: center
+  Segment    Earned Premium   Incurred Losses   Loss Ratio
+  --------- ---------------- ----------------- ------------
+  A           \$1,000,000        \$650,000         65%
+  B           \$1,500,000       \$1,200,000        80%
+  C           \$2,000,000       \$1,900,000        95%
+:::
+
+::: {.callout-tip}
+## Interpretation
+
+Segment C has the highest loss ratio. This does not automatically mean the segment is bad, but it suggests that the pricing, underwriting, or claim experience should be investigated.
+:::
+
+## Key Takeaways
+
+-   Visualization helps actuaries communicate complex results.
+
+-   The best chart depends on the question being asked.
+
+-   Visualizations should support interpretation, not decoration.
+
+-   In P&C insurance, common visuals include loss ratio charts, trend charts, development triangles, and model diagnostics.
+
+## Practice Problems
+
+::: {.callout-warning}
+## Exercise
+
+Which chart type would you use to show loss ratio by territory? Explain why.
+:::
+
+::: {.callout-warning}
+## Exercise
+
+Which chart type would you use to show claim counts over time? Explain why.
+:::

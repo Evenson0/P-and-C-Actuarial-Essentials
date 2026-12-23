@@ -1,18 +1,5 @@
 # P&C Actuarial Essentials
 
-An Exploration of Property and Casualty Insurance and Actuarial Work
+Independent study notes by Evenson Auguste. Original Overleaf sources are preserved in `latex/original`. Quarto chapters are in `chapters`.
 
-Independent study notes by Evenson Auguste. Work in progress; not an official CAS publication.
-
-## Contents
-
-1. Foundations of Insurance and Careers in P&C
-2. Technical Foundations: Excel Skills
-3. Data Visualization
-4. Insurance Pricing
-5. Reserving
-6. Predictive Modeling
-
-## Planned publication
-
-Quarto book with HTML and PDF formats. Original Overleaf sources will be preserved. Review rights to course-derived materials before public deployment.
+Install Quarto and run `quarto preview` or `quarto render --to html`. For PDF install TinyTeX (`quarto install tinytex`) and run `quarto render --to pdf`. To publish, set GitHub Pages source to GitHub Actions in repository settings. Review rights to course-derived material before public deployment.
